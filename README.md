@@ -16,7 +16,6 @@
 <td width="55%" valign="middle">
 
 ### 👩‍💻 About Me
-### 👩‍💻 About Me
 
 * 🌐 **Portfolio:** [ushasahu.vercel.app](https://ushasahu.vercel.app/)
 * 💻 Full Stack Developer with experience in MERN & modern web technologies
