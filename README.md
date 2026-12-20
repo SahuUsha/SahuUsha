@@ -16,12 +16,14 @@
 <td width="55%" valign="middle">
 
 ### 👩‍💻 About Me
+### 👩‍💻 About Me
 
+* 🌐 **Portfolio:** [ushasahu.vercel.app](https://ushasahu.vercel.app/)
 * 💻 Full Stack Developer with experience in MERN & modern web technologies
 * 🤖 Exploring Generative AI, LLMs & AI API Integration
 * ☁️ Learning Cloud Computing, AWS & DevOps
 * 🚀 Building practical projects and continuously improving my skills
-* 📫 Reach me at **ushasahu2010sahu@gmail.com**
+* 📫 **Email:** ushasahu2010sahu@gmail.com
 
 </td>
 
